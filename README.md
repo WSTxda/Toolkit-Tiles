@@ -59,17 +59,19 @@ Whether you need a quick measurement, a random decision, system controls, or an 
 3. Add the Toolkit Tiles you want to your active panel.
 4. Tap any tile to use it instantly.
 
+## Requirements
+
 > [!IMPORTANT]
 > Tile availability and behavior may vary by device and Android version.  
 > Some tiles require specific system permissions, hardware features, or services.  
 > If a required permission or feature is missing or disabled, the tile may not work or may prompt you to enable it.
 
--------
-
-### Download
+## Download
 
 [<img src="https://raw.githubusercontent.com/WSTxda/WSTxda/main/images/GitHub.svg" alt="Get it on GitHub" height="80">](https://github.com/WSTxda/Toolkit-Tiles/releases/latest)
 [<img src="https://raw.githubusercontent.com/WSTxda/WSTxda/main/images/Telegram.svg" alt="Get it on Telegram" height="80">](https://t.me/WSTprojects)
+
+## Development
 
 ### Donate
 
@@ -78,5 +80,5 @@ Whether you need a quick measurement, a random decision, system controls, or an 
 
 ### Credits
 
-**[Mike Klimek](https://github.com/Tetr4)**  
+**[Mike Klimek](https://github.com/Tetr4)**<br>
 For the original [CompassTile](https://github.com/Tetr4/CompassTile) project, inspired by a CyanogenMod / LineageOS feature.
